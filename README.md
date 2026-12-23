@@ -2,34 +2,51 @@
 
 ### 🎓 Software Engineering Student | Aspiring Software Engineer
 
-Welcome to my GitHub profile!
-
-I'm a Software Engineering student passionate about programming, technology, problem-solving and building useful software applications.
+Welcome to my GitHub! I'm passionate about programming, problem-solving, technology, and building useful software applications.
 
 ## 🚀 About Me
+
 - 🎓 Currently studying Software Engineering.
 - 💻 Learning C++ and Python.
 - 🌱 Improving my programming and problem-solving skills.
 - 🧠 Exploring Data Structures and Algorithms.
 - 🎯 Working towards becoming a professional Software Engineer.
+- 🤝 Open to learning and collaborating on interesting projects.
 
 ## 🛠️ Skills & Technologies
 
-**Currently Learning:**
-- C++
-- Python
-- Git & GitHub
-- Programming Fundamentals
+### Programming Languages
+<p>
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+</p>
 
-## 📌 My Goals
-- Build practical software projects.
-- Improve my coding skills every day.
-- Learn modern software development.
-- Collaborate with other developers.
+### Tools
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+</p>
 
-## 📂 My Projects
+## 📚 Currently Learning
 
-Coming soon! I'm working on building and publishing my projects.
+- C++ Programming
+- Python Programming
+- Object-Oriented Programming
+- Data Structures and Algorithms
+- Software Engineering Fundamentals
+
+## 📂 Featured Projects
+
+🚧 More projects coming soon! I'm currently developing my programming skills and working on practical projects.
+
+## 🎯 My Goals
+
+- Build real-world software projects.
+- Strengthen my problem-solving abilities.
+- Learn modern software development practices.
+- Contribute to open-source projects.
+- Grow as a professional software engineer.
 
 ## 📫 Connect With Me
 
@@ -39,4 +56,4 @@ Coming soon! I'm working on building and publishing my projects.
 
 ⭐ Thanks for visiting my profile!
 
-**Keep Learning. Keep Building.** 🚀
+**Keep Learning. Keep Building. Keep Growing.** 🚀
